@@ -1,0 +1,11 @@
+Funding ephemeral TESTNET accounts via Friendbot (keys never saved)...
+{
+  "network": "stellar-testnet",
+  "client": "GBCFB5BOAN7QKCYTLAUKWHHTGYE3DOKYGEFYKCYDAJMITDATIAJYYQDX",
+  "tester": "GDFLXRXNKOWY2RYOLDK4BO7SWAYPLL5LMGQNNN6X6PZIVA7UXSN4DF3B",
+  "amount_xlm": "1",
+  "verdict": "PASS",
+  "report_sha256": "1b1ee2052ecc1e7b7a674405c454652e8679c5343af8cebd1e75f60cb5962ecb",
+  "tx_hash": "b4b96e6b412bbcf9ffbadc3d9f128d6e66e61d6ea769f3adb67f7f62c6de9bf2",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/b4b96e6b412bbcf9ffbadc3d9f128d6e66e61d6ea769f3adb67f7f62c6de9bf2"
+}

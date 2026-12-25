@@ -1,0 +1,8 @@
+{
+  "tx_hash": "b4b96e6b412bbcf9ffbadc3d9f128d6e66e61d6ea769f3adb67f7f62c6de9bf2",
+  "memo_type": "hash",
+  "onchain_memo_hex": "1b1ee2052ecc1e7b7a674405c454652e8679c5343af8cebd1e75f60cb5962ecb",
+  "report_sha256": "1b1ee2052ecc1e7b7a674405c454652e8679c5343af8cebd1e75f60cb5962ecb",
+  "successful": true,
+  "MATCH": true
+}

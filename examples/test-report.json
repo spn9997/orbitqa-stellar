@@ -1,0 +1,22 @@
+{
+  "project": "checkout-flow",
+  "run_id": "2026-12-25-orbit-001",
+  "tester": "sreepn",
+  "cases": [
+    {
+      "id": "TC01",
+      "name": "login valid",
+      "result": "pass"
+    },
+    {
+      "id": "TC02",
+      "name": "pay card declined shows error",
+      "result": "pass"
+    },
+    {
+      "id": "TC03",
+      "name": "refund receipt email",
+      "result": "pass"
+    }
+  ]
+}
